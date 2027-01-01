@@ -1,0 +1,7 @@
+# slide lists, windows, results, and weights stay on your computer
+*.csv
+*.pt
+*.safetensors
+/work/
+/results/
+__pycache__/

@@ -1,0 +1,13 @@
+# inference was tested with torch 2.4.1, numpy 2.2.6, opencv 4.12.0, openslide-python 1.4.3, pillow 12.0.0, safetensors 0.7.0
+torch>=2.1
+numpy
+opencv-python-headless
+openslide-bin
+openslide-python
+pillow
+safetensors
+# only for training: the teacher models, with the versions named by TITAN
+timm==1.0.3
+transformers==4.46.0
+einops==0.6.1
+einops-exts==0.0.4

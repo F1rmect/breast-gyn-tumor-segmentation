@@ -1,0 +1,72 @@
+{
+  "breast carcinoma": [
+    "A hematoxylin and eosin stained section showing invasive carcinoma of the breast with malignant ductal structures.",
+    "A histopathology slide of infiltrating mammary carcinoma forming irregular nests in fibrous stroma.",
+    "Microscopic examination reveals invasive breast carcinoma forming malignant tubules.",
+    "An H&E stained field of cords of atypical mammary epithelial cells invading breast stroma.",
+    "A pathology image showing invasive breast carcinoma with pleomorphic malignant epithelial cells."
+  ],
+  "endometrial carcinoma": [
+    "A hematoxylin and eosin stained section showing endometrioid adenocarcinoma of the endometrium.",
+    "A histopathology slide of endometrial adenocarcinoma with back-to-back crowded atypical glands.",
+    "Microscopic examination reveals confluent cribriform growth of malignant endometrial glands.",
+    "An H&E stained field of uterine adenocarcinoma with complex glandular architecture and atypia.",
+    "A pathology image showing malignant glandular epithelium invading endometrial stroma."
+  ],
+  "ovarian carcinoma": [
+    "A hematoxylin and eosin stained section showing high grade serous carcinoma of the ovary.",
+    "A histopathology slide of ovarian carcinoma with complex papillae and marked nuclear pleomorphism.",
+    "Microscopic examination reveals serous carcinoma with solid nests of atypical ovarian tumor cells.",
+    "An H&E stained field of high-grade tubo-ovarian serous carcinoma with irregular slit-like spaces.",
+    "A pathology image showing ovarian serous carcinoma with hyperchromatic pleomorphic nuclei and mitoses."
+  ],
+  "cervical carcinoma": [
+    "A hematoxylin and eosin stained section showing invasive squamous cell carcinoma of the uterine cervix.",
+    "A histopathology slide of cervical carcinoma with irregular invasive squamous nests and keratinization.",
+    "Microscopic examination reveals endocervical adenocarcinoma with infiltrating atypical glands.",
+    "An H&E stained field of poorly differentiated squamous carcinoma infiltrating cervical stroma.",
+    "A pathology image showing cervical adenocarcinoma with malignant glandular epithelium."
+  ],
+  "uterine carcinosarcoma": [
+    "A hematoxylin and eosin stained section showing uterine carcinosarcoma with malignant epithelial and mesenchymal components.",
+    "A histopathology slide of biphasic malignant mixed Mullerian tumor of the uterus.",
+    "Microscopic examination reveals carcinosarcoma showing malignant glands and pleomorphic spindle cells.",
+    "An H&E stained field of high-grade carcinoma admixed with a malignant sarcomatous component in the uterus.",
+    "A pathology image showing uterine carcinosarcoma with a transition from epithelial nests to atypical spindle cells."
+  ],
+  "tumor-free endometrium": [
+    "A hematoxylin and eosin stained section showing benign proliferative endometrium with regularly spaced glands and bland nuclei.",
+    "A histopathology slide of non-neoplastic secretory endometrial glands with subnuclear vacuoles.",
+    "Microscopic examination reveals normal endometrial glands separated by cellular endometrial stroma.",
+    "An H&E stained field of benign tortuous secretory glands of the endometrium.",
+    "A pathology image showing proliferative endometrial glands lined by cytologically bland columnar cells."
+  ],
+  "tumor-free cervix": [
+    "A hematoxylin and eosin stained section showing benign stratified squamous epithelium of the cervix with orderly maturation.",
+    "A histopathology slide of benign cervical squamous metaplasia in the transformation zone.",
+    "Microscopic examination reveals benign endocervical glands lined by bland mucinous columnar cells.",
+    "An H&E stained field of normal uterine cervix with mature nonkeratinizing squamous mucosa.",
+    "A pathology image showing inflamed benign endocervical mucosa with reactive glands."
+  ],
+  "tumor-free ovary": [
+    "A hematoxylin and eosin stained section showing benign ovarian stroma with bland spindle cells.",
+    "A histopathology slide of normal ovarian cortex with follicles and granulosa cells.",
+    "Microscopic examination reveals benign ovarian corpus luteum with luteinized cells.",
+    "An H&E stained field of normal fallopian tube with folded ciliated epithelium.",
+    "A pathology image showing benign ovarian follicle surrounded by normal stroma."
+  ],
+  "connective tissue, muscle, and fat": [
+    "A hematoxylin and eosin stained section showing collagen-rich desmoplastic stroma around a tumor.",
+    "A histopathology slide of fibrous tissue with spindle-shaped fibroblasts.",
+    "Microscopic examination reveals bland smooth muscle bundles of the myometrium.",
+    "An H&E stained field of mature adipose tissue with thin fibrous septa.",
+    "A pathology image showing intratumoral fibrotic stroma with dense collagen."
+  ],
+  "artifacts, inflammation, and necrosis": [
+    "A hematoxylin and eosin stained section showing necrotic tissue with eosinophilic debris and nuclear dust.",
+    "A histopathology slide of dense lymphocytic infiltration with small dark lymphocytes.",
+    "Microscopic examination reveals frozen section with ice crystal vacuoles and tissue clefts.",
+    "An H&E stained field of histological section with folded tissue and overlapping layers.",
+    "A pathology image showing crush artifact with distorted and streaked nuclei."
+  ]
+}
