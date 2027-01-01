@@ -3,9 +3,8 @@
 Code of "A compact background-aware convolution–transformer network for tumor segmentation in breast and gynecological
 pathology". The network outlines tumors of the breast, ovary, endometrium, and cervix in paraffin and frozen sections, and
 breast cancer metastases in lymph nodes. Its encoder is distilled from
-[Virchow2](https://huggingface.co/paige-ai/Virchow2), [UNI2-h](https://huggingface.co/MahmoodLab/UNI2-h), and CONCH v1.5
-with the slide encoder of [TITAN](https://huggingface.co/MahmoodLab/TITAN). Slides and weights are not included.
-
+[Virchow2](https://huggingface.co/paige-ai/Virchow2), [UNI2-h](https://huggingface.co/MahmoodLab/UNI2-h), and [CONCH v1.5](https://huggingface.co/MahmoodLab/conchv1_5)
+with the slide encoder of [TITAN](https://huggingface.co/MahmoodLab/TITAN).
 ## Install
 
 ```
