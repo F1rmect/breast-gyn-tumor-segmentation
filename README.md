@@ -11,9 +11,6 @@ with the slide encoder of [TITAN](https://huggingface.co/MahmoodLab/TITAN).
 pip install -r requirements.txt
 ```
 
-Python 3.10 or newer is needed. For training, request access to the three teacher models on Hugging Face and log in there
-with a token.
-
 ## Train
 
 ```
